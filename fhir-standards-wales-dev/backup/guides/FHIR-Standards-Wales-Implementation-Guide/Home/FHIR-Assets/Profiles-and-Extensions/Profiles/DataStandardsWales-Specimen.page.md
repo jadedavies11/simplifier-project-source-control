@@ -33,8 +33,8 @@ A direct link to the Data Standards Wales asset can be accessed here - {{link:ht
   </div>
   <div id="tabeg" class="tabcontent">
     <list>
-      <li>{{pagelink:Example-Specimen-Blood, text:Example Specimen - Blood}}</li>
-      <li>{{pagelink:Example-Specimen-Urine, text:Example Specimen - Urine}}</li>
+      <li>{{pagelink:Example-Specimen-Blood, text: Example Specimen - Blood}}</li>
+      <li>{{pagelink:Example-Specimen-Urine, text: Example Specimen - Urine}}</li>
     </list>
   </div>    
 </div>
@@ -49,11 +49,18 @@ Refer to the {{pagelink:Mandatory-and-Must-Support-Data-Elements,text: Mandatory
 **Each Specimen must support:**
 1. An identifier *
 1. A container
+1. A container expiry date
 1. A receivedTime
 1. A request reference
 1. A collection datetime
 
 *see Implementation Guidance for the identifier element below
+
+### Extensions
+
+The following extensions are defined for use within this profile: 
+* Data Standards Wales Extensions:
+    * {{pagelink:Extension-DataStandardsWales-SpecimenContainerExpiry}} is used to specify the expiry date of the specimen container.
 
 ### Implementation Guidance
 * The `Specimen.type` field **SHALL** be populated.
@@ -61,12 +68,6 @@ Refer to the {{pagelink:Mandatory-and-Must-Support-Data-Elements,text: Mandatory
 <br><br>
 * The `Specimen.identifier` field **SHOULD** contain all available identifiers. Typical identifiers include:
   * Identifiers assigned to the Specimen by the Welsh Results and Reporting Service
-
-### Example Specimens
-The following example resources are provided within this guide:
-
-* {{pagelink:Example-DataStandardsWales-Specimen-Blood, text:Example Specimen - Blood}}
-* {{pagelink:Example-DataStandardsWales-Specimen-Urine, text:Example Specimen - Urine}}
 
 ### Mandatory Search Parameters
 The following search parameters and search parameter combinations **SHALL** be supported:

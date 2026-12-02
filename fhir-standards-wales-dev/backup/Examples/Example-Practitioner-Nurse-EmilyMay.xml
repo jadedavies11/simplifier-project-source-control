@@ -6,7 +6,7 @@
     <text>
         <status value="generated" />
         <div xmlns="http://www.w3.org/1999/xhtml">MAY, Emily B, Ms (NMC:AB12345X)</div>
-    </text> 		
+    </text>
 	<identifier>
 		<system value="https://fhir.nhs.wales/Id/nadex-identifier" />
 		<value value="em112233" />
@@ -25,5 +25,5 @@
 		<given value="Beatrice" />
     	<prefix value="Ms" />
 	</name>
-	<gender value="Female" />
+	<gender value="female" />
 </Practitioner>

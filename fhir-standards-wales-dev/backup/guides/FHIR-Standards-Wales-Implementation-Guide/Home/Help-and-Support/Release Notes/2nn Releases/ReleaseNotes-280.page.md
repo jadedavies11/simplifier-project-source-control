@@ -4,19 +4,34 @@ Package:
 * {{pagelink:Home/FHIR-Assets/Profile-Index.page.md,text:Profiles}}:
     * New Profiles
     * Changes to Profiles
+        * DataStandardsWales-Specimen
+            * Updated version from 0.2.1 to 0.3.0
+            * .container. Added Extension-DataStandardsWales-SpecimenContainerExpiry
     * Removed Profiles
 * {{pagelink:Home/FHIR-Assets/Extension-Index.page.md,text:Extensions}}:
     * New Extensions
+        * Extension-DataStandardsWales-SpecimenContainerExpiry
     * Changes to Extensions
     * Removed Extensions
 * {{pagelink:Home/FHIR-Assets/CodeSystem-Index.page.md,text:CodeSystems}}:
     * New Code Systems
         * DataStandardsWales-RecordStatus
     * Changes to Code Systems
+        * DataStandardsWales-GenderIdentity
+            * Updated version from 1.0.2 to 1.0.3
+            * .date. Changed to valid date
+            * Removed trailing white space from code
         * DataStandardsWales-LocationType
             * Updated version from 0.1.0 to 0.2.0
             * Removed code for GP surgery
             * Added codes for GP surgery main and GP surgery branch
+        * DataStandardsWales-OrganizationClassification
+            * Removed trailing white spaces from code
+        * DataStandardsWales-OrganizationSubclassification
+            * Removed trailing white spaces from code
+        * DataStandardsWales-UEC-ActivityType
+            * Updated version from 1.0.1 to 1.0.2
+            * Removed trailing white space from code
     * Removed Code Systems
 * {{pagelink:Home/FHIR-Assets/ValueSet-Index.page.md,text:ValueSets}}:
     * New Value Sets
@@ -38,11 +53,30 @@ Package:
     * New Examples
         * Example-Location-NPT
     * Changes to Examples
+        * Example-AllergyIntolerance-Aspirin
+            * .clinicalStatus.coding.display. Corrected display from active to Active
+            * .verificationStatus.coding.display. Corrected display from unconfirmed to Unconfirmed
+        * Example-AllergyIntolerance-Potato
+            * .clinicalStatus.coding.display. Corrected display from active to Active
+            * .verificationStatus.coding.display. Corrected display from unconfirmed to Unconfirmed
+        * Example-AllergyIntolerance-Potato-SoftDelete
+            * .verificationStatus.coding.display. Corrected display from Entered in error to Entered in Error
         * Example-Appointment-GenSurgery
             * .start. Updated time to instant
             * .end. Updated time to instant
+        * Example-Encounter-EmergencyAdmission
+            * .status. Corrected code finished to Finished
         * Example-Location-WardE
             * .partOf. Added Example-Location-NPT
+        * Example-MedicationStatement-Atorvastatin-Discharge
+            * Removed trailing white spaces from code
+        * Example-MedicationStatement-Bendroflumethiazide-Inpatient
+            * Removed trailing white spaces from code
+        * Example-MedicationStatement-DurogesicDTrans-Inpatient
+            * .medicationCodeableConcept.coding.display. Changed to Durogesic DTrans 25micrograms/hour transdermal patches
+            * .medicationCodeableConcept.text. Changed to Durogesic DTrans 25 micrograms/hour transdermal patches - Apply one patch every 72 hours
+        * Example-MedicationStatement-Enbrel-Outpatient
+            * .text.status. Removed duplicate end tag
         * Example-Observation-ACVPU
             * id. Added Example-Observation-ACVPU
         * Example-Observation-BloodPressure
@@ -55,18 +89,6 @@ Package:
             * id. Added Example-Observation-RespiratoryRate
         * Example-Observation-Weight
             * id. Added Example-Observation-Weight
-        * Example-Practitioner-Consultant-JoeBloggs
-            * .gender. Corrected code from male to Male
-        * Example-Practitioner-Consultant
-            * .gender. Corrected code from male to Male
-        * Example-Practitioner-Dietitian-JudeFrancis
-            * .gender. Corrected code from female to Female
-        * Example-Practitioner-Nurse-EmilyMay
-            * .gender. Corrected code from female to Female
-        * Example-Practitioner-Physiotherapist
-            * .gender. Corrected code male to Male
-        * Example-Practitioner-PrescribingNurse
-            * .gender. Corrected code female to Female
         * Example-Questionnaire-GrowthChartCondition
             * .type. Corrected value
         * Example-QuestionnaireResponse-GrowthChartCondition
@@ -84,8 +106,8 @@ Guide:
 * Added new pages to outline the Value Sets created in this release
 * Restructured and extended scope of Release Notes
 * Updated Care Documents guidance to clarify use cases
-* Updated Example Index with amended example links, new examples, and additional warnings regarding use.
+* Updated Example Index with amended example links, new examples, and additional warnings regarding use
 * Update Guide pages with amended example links
 * Updated Profile pages with amended example links
-* Updated Naming Convention Guidance page to reflect Example changes
+* Updated Specimen Profile page with added Must Support element and Extension link, and removed duplicated example links
 * Updated Version Control and Ballot Process page with current status definitions

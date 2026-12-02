@@ -6,7 +6,7 @@
     <text>
         <status value="generated" />
         <div xmlns="http://www.w3.org/1999/xhtml">PIPER, Peter (NHS: 1192335566)</div>
-    </text>         
+    </text>
     <identifier>
         <extension url="https://fhir.hl7.org.uk/StructureDefinition/Extension-UKCore-NHSNumberVerificationStatus">
             <valueCodeableConcept>
@@ -19,16 +19,16 @@
         </extension>
         <system value="https://fhir.nhs.uk/Id/nhs-number" />
         <value value="1192335566" />
-    </identifier>	
+    </identifier>
     <name>
         <family value="Piper" />
         <given value="Peter" />
     </name>
-    <gender value="Male" />
+    <gender value="male" />
     <birthDate value="1981-07-03" />
     <address>
         <line value="14 Semore View" />
         <line value="Porthcawl" />
         <postalCode value="CF32 0AY" />
-    </address>     
+    </address>
 </Patient>

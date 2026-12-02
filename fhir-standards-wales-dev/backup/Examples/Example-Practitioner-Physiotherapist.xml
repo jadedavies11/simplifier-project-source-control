@@ -6,7 +6,7 @@
     <text>
         <status value="generated" />
         <div xmlns="http://www.w3.org/1999/xhtml">Philip Wickins (HCPC: PH12345)</div>
-    </text> 	
+    </text>
 	<identifier>
 		<system value="https://fhir.nhs.wales/Id/nadex-identifier" />
 		<value value="ph234567" />
@@ -28,5 +28,5 @@
 		<value value="01446 111223" />
 		<use value="work" />
 	</telecom>
-	<gender value="Male" />
+	<gender value="male" />
 </Practitioner>

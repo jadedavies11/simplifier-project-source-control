@@ -20,7 +20,7 @@
             <system value="https://dmd.nhs.uk" />
             <code value="39733011000001106" />
             <display value="Atorvastatin 20mg tablets" />
-        </coding>      
+        </coding>
         <text value="Atorvastatin 20mg tablets" />
     </medicationCodeableConcept>
     <subject>
@@ -39,7 +39,7 @@
     <dosage>
         <timing>
             <repeat>
-                <frequency value="1" />                  
+                <frequency value="1" />
                 <period value="1" />
                 <periodUnit value="d" />
                 <when value="EVE.late" />

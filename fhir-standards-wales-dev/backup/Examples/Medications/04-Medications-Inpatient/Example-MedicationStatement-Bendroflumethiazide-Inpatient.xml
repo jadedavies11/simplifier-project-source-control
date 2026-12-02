@@ -21,7 +21,7 @@
             <system value="https://dmd.nhs.uk" />
             <code value="91135008 "> </code>
             <display value="Bendroflumethiazide" />
-        </coding>      
+        </coding>
         <text value="Bendroflumethiazide" />
     </medicationCodeableConcept>
     <subject>

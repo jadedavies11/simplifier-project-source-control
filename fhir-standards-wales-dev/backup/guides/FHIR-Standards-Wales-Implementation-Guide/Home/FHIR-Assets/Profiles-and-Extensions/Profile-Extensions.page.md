@@ -76,4 +76,10 @@ The Extensions created for this Implementation Guide are listed with the Profile
 </ul>
 </div>
 
+<p><b>DataStandardsWales-Specimen</b></p>
+<ul>
+    <li>{{pagelink:Extension-DataStandardsWales-SpecimenContainerExpiry}}</li>
+</ul>
+</div>
+
 </div>

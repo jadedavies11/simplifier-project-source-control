@@ -83,12 +83,6 @@ The `DocumentReference.extension:digitalStatus` field **SHALL** be populated wit
 - UNK
 <br>
 
-The `DocumentReference.custodian` field **SHOULD** be populated to identify the organisation responsible for maintaining the document. Recording a custodian supports document governance, provenance, organisational accountability, and cross-organisational information sharing by providing a clear source of stewardship for the document throughout its lifecycle.
-<br>
-
-The `DocumentReference.content.attachment.contentType` field **SHOULD** be populated to enable receiving systems to correctly interpret, process, and render the referenced document. Recording the document MIME type promotes interoperability and supports safe document exchange between systems.
-<br>
-
 ### Extensions
 The extensions listed below allow a number of the data elements listed above to be supported where not currently supported by the FHIR standard:
   * Data Standards Wales extensions

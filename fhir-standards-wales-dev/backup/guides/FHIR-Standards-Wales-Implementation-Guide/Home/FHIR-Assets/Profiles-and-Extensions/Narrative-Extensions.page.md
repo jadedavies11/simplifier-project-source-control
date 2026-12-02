@@ -159,6 +159,12 @@ The Extensions created for this Implementation Guide are listed with the Profile
 		<td>{{pagelink:DataStandardsWales-Encounter-UEC}}</td>
 		<td style="font-size: 90%;">Encounter.extension:uecExpectedTimeOfTreatment</td>
 		<td></td>
-	</tr>	
+	</tr>
+	<tr>
+		<td scope="row">{{pagelink:Extension-DataStandardsWales-SpecimenContainerExpiry}}</td>
+		<td>{{pagelink:DataStandardsWales-Specimen}}</td>
+		<td style="font-size: 90%;">Specimen.container.extension:specimenContainerExpiry</td>
+		<td></td>
+	</tr>
 	</tbody>
 </table>

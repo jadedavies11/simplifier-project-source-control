@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CodeSystem xmlns="http://hl7.org/fhir">
-    <id value="DataStandardsWales-OrganizationClassification"/>
-    <url value="https://fhir.nhs.wales/CodeSystem/DataStandardsWales-OrganizationClassification"/>	
-    <version value="0.1.0"/>
-    <name value="DataStandardsWalesOrganizationClassification"/>
+	<id value="DataStandardsWales-OrganizationClassification"/>
+	<url value="https://fhir.nhs.wales/CodeSystem/DataStandardsWales-OrganizationClassification"/>
+	<version value="0.1.0"/>
+	<name value="DataStandardsWalesOrganizationClassification"/>
 	<title value="Data Standards Wales Organization Classification"/>
-    <status value="draft"/>
-    <experimental value="false"/>
-    <date value="2026-05-06"/>
-    <publisher value="NHS Wales"/>
-    <contact>
+	<status value="draft"/>
+	<experimental value="false"/>
+	<date value="2026-05-06"/>
+	<publisher value="NHS Wales"/>
+	<contact>
 		<name value="FHIR Standards"/>
 		<telecom>
 			<system value="email"/>
 			<value value="fhir.standards@wales.nhs.uk"/>
 			<use value="work"/>
 		</telecom>
-    </contact>
-    <description value="Code system to apply a higher level classification to organizations."/>
-    <copyright value="2026 NHS Wales."/>
-    <caseSensitive value="true"/>
-    <content value="complete"/>
+	</contact>
+	<description value="Code system to apply a higher level classification to organizations."/>
+	<copyright value="2026 NHS Wales."/>
+	<caseSensitive value="true"/>
+	<content value="complete"/>
 	<concept>
 		<code value="provider-authority"/>
 		<display value="Provider authority"/>

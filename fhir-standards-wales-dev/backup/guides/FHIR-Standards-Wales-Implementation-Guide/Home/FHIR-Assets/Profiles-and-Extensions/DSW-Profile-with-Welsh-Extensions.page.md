@@ -201,5 +201,13 @@ This is a list of Data Standards Wales profiles with local extensions to be used
 			<a href="https://simplifier.net/packages/hl7.fhir.r4.core/4.0.1/files/3001376">AdministrativeGender</a>
 		</td>
     </tr>
+	</tr>
+	<tr>
+		<td scope="row">{{pagelink:DataStandardsWales-Specimen}}</td>
+		<td>{{pagelink:Extension-DataStandardsWales-SpecimenContainerExpiry}}</td>
+		<td style="font-size: 90%;">extension:specimenContainerExpiry</td>
+		<td></td>
+		<td></td>
+	</tr>
 	</tbody>
 </table>
