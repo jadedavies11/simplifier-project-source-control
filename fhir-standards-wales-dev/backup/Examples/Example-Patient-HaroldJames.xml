@@ -6,7 +6,7 @@
     <text>
         <status value="generated" />
         <div xmlns="http://www.w3.org/1999/xhtml">JAMES, Harold (NHS: 3795624165)</div>
-    </text>     
+    </text>
     <extension url="https://fhir.hl7.org.uk/StructureDefinition/Extension-UKCore-EthnicCategory">
         <valueCodeableConcept>
             <coding>
@@ -15,7 +15,7 @@
                 <display value="Any White Background, including Welsh, English, Scottish, Northern Irish, British, Irish" />
             </coding>
         </valueCodeableConcept>
-    </extension>  
+    </extension>
     <extension url="https://fhir.nhs.wales/StructureDefinition/Extension-DataStandardsWales-Religion">
         <valueCodeableConcept>
             <coding>
@@ -37,7 +37,7 @@
         </extension>
         <system value="https://fhir.nhs.uk/Id/nhs-number" />
         <value value="3795624165" />
-    </identifier> 
+    </identifier>
     <identifier>
         <system value="https://fhir.sbuhb.nhs.wales/Id/pas-identifier" />
         <value value="E100054" />
@@ -52,14 +52,14 @@
         <system value="phone" />
         <value value="01446231234" />
     </telecom>
-    <gender value="Male" />
+    <gender value="male" />
     <birthDate value="1965-10-10" />
     <address>
         <line value="36 Ely Street"/>
         <line value="Bettws"/>
         <city value="Carmarthenshire"/>
         <district value="Carmarthen"/>
-        <postalCode value="SA31 4EL"/>        
+        <postalCode value="SA31 4EL"/>
      </address>
     <communication>
         <language>
@@ -69,5 +69,5 @@
                 <display value="English" />
             </coding>
         </language>
-    </communication>       
+    </communication>
 </Patient>

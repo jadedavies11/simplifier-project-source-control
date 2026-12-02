@@ -6,7 +6,7 @@
     <text>
         <status value="generated" />
         <div xmlns="http://www.w3.org/1999/xhtml">Sandra Huggins (NMC: 99D1234E)</div>
-    </text> 		
+    </text>
 	<identifier>
 		<system value="https://fhir.nhs.wales/Id/nadex-identifier" />
 		<value value="sa234567" />
@@ -20,8 +20,8 @@
 		<value value="99D1234E" />
 	</identifier>
 	<identifier>
-		<!-- namespace for non medical prescriber identifiers is required --> 
-		<system value="https://fhir.nhs.wales/Id/prescriber-code" />		
+		<!-- namespace for non medical prescriber identifiers is required -->
+		<system value="https://fhir.nhs.wales/Id/prescriber-code" />
 		<value value="J222233" />
 	</identifier>
 	<name>
@@ -33,5 +33,5 @@
 		<value value="01446 323211" />
 		<use value="work" />
 	</telecom>
-	<gender value="Female" />
+	<gender value="female" />
 </Practitioner>

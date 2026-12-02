@@ -1,4 +1,4 @@
-<Observation xmlns="http://hl7.org/fhir">
+<Composition xmlns="http://hl7.org/fhir">
 	<id value="Example-Composition-LabReport-Final"/>
 	<meta>
 		<profile value="https://fhir.nhs.wales/StructureDefinition/DataStandardsWales-Composition"/>
@@ -68,4 +68,4 @@
 			<reference value="Specimen/Example-Specimen-BreastBiopsy"/>
 		</entry>
 	</section>
-</Observation>
+</Composition>

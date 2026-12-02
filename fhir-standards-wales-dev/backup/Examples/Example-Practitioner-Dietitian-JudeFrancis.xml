@@ -6,7 +6,7 @@
     <text>
         <status value="generated" />
         <div xmlns="http://www.w3.org/1999/xhtml">FRANCIS, Jude, Miss (HCPC:DT123456)</div>
-    </text> 	
+    </text>
 	<identifier>
 		<system value="https://fhir.nhs.wales/Id/nadex-identifier" />
 		<value value="ju001001" />
@@ -24,5 +24,5 @@
 		<given value="Jude" />
 		<prefix value="Miss" />
 	</name>
-	<gender value="Female" />
+	<gender value="female" />
 </Practitioner>

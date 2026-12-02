@@ -26,6 +26,7 @@ The following Extensions have been created for this Implementation Guide and lis
     <li>{{pagelink:Extension-DataStandardsWales-SingleRecord-AllergiesListConfirmedDate}}</li>
     <li>{{pagelink:Extension-DataStandardsWales-SingleRecord-AllergiesListUpdated}}</li>
     <li>{{pagelink:Extension-DataStandardsWales-Speciality}}</li>
+    <li>{{pagelink:Extension-DataStandardsWales-SpecimenContainerExpiry}}</li>
     <li>{{pagelink:Extension-DataStandardsWales-SuccessorOrganization}}</li>
     <li>{{pagelink:Extension-DataStandardsWales-UECAttendanceCategory}}</li>
     <li>{{pagelink:Extension-DataStandardsWales-UECDischargeInformationGiven}}</li>

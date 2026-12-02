@@ -20,9 +20,9 @@
         <coding>
             <system value="https://dmd.nhs.uk"/>
             <code value="37354111000001103" />
-            <display value="Durogesic DTrans 25micrograms/hour transdermal patches">Durogesic DTrans 25 micrograms/hour transdermal patches - Apply one patch every 72 hours</display>
-        </coding>      
-        <text value="Durogesic DTrans 25micrograms/hour transdermal patches" />
+            <display value="Durogesic DTrans 25micrograms/hour transdermal patches" />
+        </coding>     
+        <text value="Durogesic DTrans 25 micrograms/hour transdermal patches - Apply one patch every 72 hours" />
     </medicationCodeableConcept>
     <subject>
         <reference value="Patient/Example-Patient-PeterPiper" />

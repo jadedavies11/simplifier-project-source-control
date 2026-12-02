@@ -2,12 +2,12 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="DataStandardsWales-Specimen" />
   <url value="https://fhir.nhs.wales/StructureDefinition/DataStandardsWales-Specimen" />
-  <version value="0.2.1" />
+  <version value="0.3.0" />
   <name value="DataStandardsWalesSpecimen" />
   <title value="Data Standards Wales Specimen" />
   <status value="draft" />
   <experimental value="false" />
-  <date value="2026-07-13" />
+  <date value="2026-11-20" />
   <publisher value="NHS Wales" />
   <contact>
     <name value="FHIR Standards" />
@@ -80,6 +80,15 @@
     <element id="Specimen.container">
       <path value="Specimen.container" />
       <mustSupport value="true" />
+    </element>
+    <element id="Specimen.container.extension:specimenContainerExpiry">
+      <path value="Specimen.container.extension" />
+      <sliceName value="specimenContainerExpiry" />
+      <type>
+        <code value="Extension" />
+        <profile value="https://fhir.nhs.wales/StructureDefinition/Extension-DataStandardsWales-SpecimenContainerExpiry" />
+      </type>
+      <isModifier value="false" />
     </element>
     <element id="Specimen.note.author[x]">
       <path value="Specimen.note.author[x]" />

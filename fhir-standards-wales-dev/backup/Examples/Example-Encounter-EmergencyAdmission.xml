@@ -20,7 +20,7 @@
                 <display value="Patient discharged on clinical advice or with clinical consent" />
             </coding>
         </valueCodeableConcept>
-    </extension>        
+    </extension>
     <status value="finished" />
     <class>
         <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode" />
@@ -69,7 +69,7 @@
                 <code value="19" />
                 <display value="Own Home" />
             </coding>
-        </dischargeDisposition>        
+        </dischargeDisposition>
     </hospitalization>
     <location>
         <location>

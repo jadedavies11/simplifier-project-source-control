@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CodeSystem xmlns="http://hl7.org/fhir">
     <id value="DataStandardsWales-UEC-ActivityType"/>
-    <url value="https://fhir.nhs.wales/CodeSystem/DataStandardsWales-UEC-ActivityType"/>	
-    <version value="1.0.1" />
+    <url value="https://fhir.nhs.wales/CodeSystem/DataStandardsWales-UEC-ActivityType"/>
+    <version value="1.0.2" />
     <name value="DataStandardsWales-UEC-ActivityType"/>
 	<title value="Data Standards Wales UEC Activity Type"/>
     <status value="active" />
     <experimental value="false" />
-    <date value="2026-07-13" />
+    <date value="2026-11-26" />
     <publisher value="NHS Wales" />
 	<contact>
-		<name value="FHIR Standards"/>	
+		<name value="FHIR Standards"/>
 		<telecom>
 			<system value="email"/>
 			<value value="fhir.standards@wales.nhs.uk"/>
 			<use value="work"/>
 		</telecom>
-	</contact>	
+	</contact>
     <description value="This CodeSystem lists reason for the patient's activity type."/>
     <copyright value="2026 NHS Wales." />
     <caseSensitive value="true"/>
@@ -32,7 +32,7 @@
     <concept>
         <code value="Minor-Injury-Unit"/>
         <display value="Emergency Care Attendance at an Emergency Care Department Type Minor Injury Unit."/>
-    </concept>	
+    </concept>
 	<concept>
         <code value="Same-Day-Emergency-Care "/>
         <display value="Emergency Care Attendance at an Emergency Care Department Type Same Day Emergency Care."/>
@@ -40,5 +40,5 @@
     <concept>
         <code value="Urgent-and-Emergency-Care-Extended-Care-Episode"/>
         <display value="Emergency Care Attendance at an Emergency Care Department Type Extended Care Episode."/>
-    </concept>   
+    </concept>
 </CodeSystem>
