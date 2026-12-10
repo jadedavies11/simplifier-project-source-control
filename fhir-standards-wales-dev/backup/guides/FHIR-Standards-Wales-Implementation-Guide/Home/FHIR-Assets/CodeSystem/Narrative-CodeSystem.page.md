@@ -214,14 +214,14 @@ The following Code Systems have been defined for this Implementation Guide and a
 		<td>{{pagelink:ValueSet-DataStandardsWales-MessageEvent}}</td>
 		<td>{{pagelink:DataStandardsWales-MessageDefinition}}</td>
 		<td style="font-size: 90%;">MessageDefinition.event</td>
-		<td style="font-size: 90%;">DEPRECATED</td>
+		<td style="font-size: 90%;">WITHDRAWN</td>
 	</tr>
 	<tr>
 		<td scope="row">{{pagelink:CodeSystem-DataStandardsWales-UEC-MessageEvent}}</td>
 		<td>{{pagelink:ValueSet-DataStandardsWales-MessageEvent}}</td>
 		<td>{{pagelink:DataStandardsWales-MessageHeader}}</td>
 		<td style="font-size: 90%;">MessageHeader.event</td>
-		<td style="font-size: 90%;">DEPRECATED</td>
+		<td style="font-size: 90%;">WITHDRAWN</td>
 	</tr>
 	<tr>
 		<td scope="row">{{pagelink:CodeSystem-MessageEvents}}</td>

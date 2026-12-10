@@ -3,24 +3,24 @@
 	<entry>
 		<fullUrl value="urn:uuid:2fbf6025-fb60-4573-94d4-a36cb892b165" />
 		<resource>
-			<Patient>			
+			<Patient>
 				<text>
 					<status value="generated" />
 					<div xmlns="http://www.w3.org/1999/xhtml">PIPER, Peter (NHS: 1192335566)</div>
-				</text>         
+				</text>
 				<identifier>
 					<extension url="https://fhir.hl7.org.uk/StructureDefinition/Extension-UKCore-NHSNumberVerificationStatus">
 						<valueCodeableConcept>
 							<coding>
 								<system value="https://fhir.hl7.org.uk/CodeSystem/UKCore-NHSNumberVerificationStatusWales"/>
 								<code value="01"/>
-								<display value="Number present and traced"/>
+								<display value="Number present &amp; traced"/>
 							</coding>
 						</valueCodeableConcept>
 					</extension>
 					<system value="https://fhir.nhs.uk/Id/nhs-number" />
 					<value value="1192335566" />
-				</identifier>	
+				</identifier>
 				<name>
 					<family value="Piper" />
 					<given value="Peter" />
@@ -47,7 +47,7 @@
 				<text>
 					<status value="generated" />
 					<div xmlns="http://www.w3.org/1999/xhtml">Dr Sally Foster (GMC: 9830222)</div>
-				</text> 	
+				</text>
 				<identifier>
 					<system value="https://fhir.hl7.org.uk/Id/gmc-number" />
 					<value value="9830222" />
@@ -57,7 +57,7 @@
 					<given value="Sally" />
 					<prefix value="Dr" />
 				</name>
-			</Practitioner>		
+			</Practitioner>
 		</resource>
 		<request>
 			<method value="POST" />
@@ -105,13 +105,13 @@
 						<display value="Ramipril 2.5mg tablet - 1 tablet in the morning"/>
 					</item>
 				</entry>
-			</List>		
+			</List>
 		</resource>
 		<request>
 			<method value="POST" />
-			<url value="List" />		
+			<url value="List" />
 		</request>
-	</entry>	
+	</entry>
 	<entry>
 		<fullUrl value="urn:uuid:9ddbc085-d95b-403e-9b9a-cd7dbf62b08d" />
 		<resource>
@@ -155,11 +155,11 @@
 				<dosage>
 					<text value="Atorvastatin 20mg tablet - 1 tablet at night" />
 				</dosage>
-			</MedicationStatement>		
+			</MedicationStatement>
 		</resource>
 		<request>
 			<method value="POST" />
-			<url value="MedicationStatement" />			
+			<url value="MedicationStatement" />
 		</request>
 	</entry>
 	<entry>
@@ -176,7 +176,7 @@
 						<code value="continuous" />
 						<display value="Continuous long term therapy" />
 					</valueCoding>
-				</extension>    
+				</extension>
 				<status value="active" />
 				<category>
 					<coding>
@@ -209,7 +209,7 @@
 		</resource>
 		<request>
 			<method value="POST" />
-			<url value="MedicationStatement" />					
+			<url value="MedicationStatement" />
 		</request>
 	</entry>
 	<entry>
@@ -226,7 +226,7 @@
 						<code value="continuous" />
 						<display value="Continuous long term therapy" />
 					</valueCoding>
-				</extension>    
+				</extension>
 				<status value="active" />
 				<category>
 					<coding>
@@ -259,7 +259,7 @@
 		</resource>
 		<request>
 			<method value="POST" />
-			<url value="MedicationStatement" />					
+			<url value="MedicationStatement" />
 		</request>
 	</entry>
 </Bundle>

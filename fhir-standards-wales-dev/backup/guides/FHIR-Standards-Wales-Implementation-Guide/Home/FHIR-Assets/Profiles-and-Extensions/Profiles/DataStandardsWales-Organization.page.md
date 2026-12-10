@@ -23,7 +23,7 @@ A direct link to the Data Standards Wales asset can be accessed here - {{link:ht
     </li>
   </ul>
   <div class="tab-main">
-    <div id="tabsnap" class="tabcontent active">      
+    <div id="tabsnap" class="tabcontent active">
       {{tree:https://fhir.nhs.wales/StructureDefinition/DataStandardsWales-Organization, snapshot}}
     </div>
     <div id="tabdiff" class="tabcontent">
@@ -45,7 +45,7 @@ A direct link to the Data Standards Wales asset can be accessed here - {{link:ht
       <li>{{pagelink:Example-Organization-NCMC, text: Example Organization - North Cardiff Medical Centre}}</li>
       <li>{{pagelink:Example-Organization-Region-SouthCentral, text:Example Organization - South Central Wales Region}}</li>
       <li>{{pagelink:Example-Organization-SBUHB, text: Example Organization - Swansea Bay University Local Health Board}}</li>
-      <li>{{pagelink:Example-Organization-UHW, text: Example Organization - University Hospital of Wales}}</li>  
+      <li>{{pagelink:Example-Organization-UHW, text: Example Organization - University Hospital of Wales}}</li>
     </list>
   </div>
 </div>
@@ -56,13 +56,13 @@ Refer to the {{pagelink:Mandatory-and-Must-Support-Data-Elements,text: Mandatory
 Each Organisation must support:
 * An identifier*
   * The `Organization.identifier` field **SHOULD** contain all available identifiers. In particular:
-    * The [Organisation Data Service](https://digital.nhs.uk/services/organisation-data-service) (ODS) issues and manages unique identification codes and accompanying reference data for organisations that interact with any area of the NHS. The ODS code for organisations managed by this service **SHOULD** be populated (this includes ANANA format codes). 
+    * The [Organisation Data Service](https://digital.nhs.uk/services/organisation-data-service) (ODS) issues and manages unique identification codes and accompanying reference data for organisations that interact with any area of the NHS. The ODS code for organisations managed by this service **SHOULD** be populated (this includes ANANA format codes).
     * The Welsh Reference and Terminology Service (WRTS) ensures that each organisation in the Welsh reference data has a unique code that **SHOULD** be populated. Where appropriate the codes issued by ODS or other national bodies are adopted. <br /><br />
 
 * The active status of the organisation
   * The `Organization.active` field **SHOULD** be populated to indicate whether the organisation is still active.  <br /><br />
 
-* Details of `Organization.type`, structured to comprise sector plus a hierarchical organisation type 
+* Details of `Organization.type`, structured to comprise sector plus a hierarchical organisation type
   * `sector` **SHOULD** be provided to distinguish public, private and third sector organisations
   * `domain` **SHOULD** be provided to identify the domain or industry in which the organisation operates
   * `classification` **SHOULD** be provided as a high level classification of the organisation type within the applicable domain.
@@ -80,7 +80,7 @@ _*See implementation guidance for the identifier element in the Slices section b
 
 ### Extensions
 
-The following extensions are defined for use within this profile: 
+The following extensions are defined for use within this profile:
 * Data Standards Wales Extensions:
     * {{pagelink:Extension-DataStandardsWales-AliasType}} is used to specify the nature of each alias.
     * {{pagelink:Extension-DataStandardsWales-SuccessorOrganization}} is used to identify the successor organisation that continues the delivery of services after the end date recorded for the organisation.
@@ -92,17 +92,16 @@ The following extensions are defined for use within this profile:
     * [Translation](https://www.hl7.org/fhir/R4/extension-translation.html) supports Welsh named organisations and addresses derived from Welsh Reference and Terminology Services (WRTS) databases. Please contact <a href="mailto:DHCW.ReferenceDataTeam@wales.nhs.uk?subject=Data%20Standards%20Wales%20FHIR%20implementation%20guide">DHCW.ReferenceDataTeam@wales.nhs.uk</a> for more information.
       * This extension to be used for each element string that has a translated value for example, would not be applicable for `Organization.address.postalCode`. For more detail, see Examples.
 
-  
+
 ### Slices
 
 Slices apply to the following elements:
-* `Organization.identifier` 
+* `Organization.identifier`
   * `Organization.identifier:wrtsOrganizationIdentifier`. See the description of Welsh Reference and Terminology Service (WRTS) identifiers under Mandatory and Must Support Data Elements above.
-  * `Organization.identifier:odsOrganisationCode`. The ODS Organisation Code is further described here: [UK Core Naming System](https://simplifier.net/guide/UKNamingSystems/Home?version=current)
-  * `Organization.identifier:gpClusterCode`. This slice was DEPRECATED at 2.6.0 and is marked as WITHDRAWN at 2.7.0. It applied to only a small proportion of organisations and was misnamed for its intended use. The identifier for a WRTS cluster can be recorded as a generic identifier using the WRTS cluster code namespace. It will also be represented in the wrtsOrganizationIdentifier slice.  <br /><br />
+  * `Organization.identifier:odsOrganisationCode`. The ODS Organisation Code is further described here: [UK Core Naming System](https://simplifier.net/guide/UKNamingSystems/Home?version=current)  <br /><br />
 
-* `Organization.type` includes a slice for each of the four organisation type variants described above under Mandatory and Must Support Data Elements: 
+* `Organization.type` includes a slice for each of the four organisation type variants described above under Mandatory and Must Support Data Elements:
   * `Organization.type:sector`
   * `Organization.type:domain`
   * `Organization.type:classification`
-  * `Organization.type:subclassification` 
+  * `Organization.type:subclassification`

@@ -133,7 +133,7 @@
             "language": {
               "coding": [
                 {
-                  "system": "https://fhir.hl7.org.uk/CodeSystem/UKCore-HumanLanguage",
+                  "system": "urn:ietf:bcp:47",
                   "code": "cy",
                   "display": "Welsh"
                 }
@@ -145,7 +145,7 @@
             "language": {
               "coding": [
                 {
-                  "system": "https://fhir.hl7.org.uk/CodeSystem/UKCore-HumanLanguage",
+                  "system": "urn:ietf:bcp:47",
                   "code": "en",
                   "display": "English"
                 }
