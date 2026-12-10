@@ -19,21 +19,21 @@
 	<name value="Neath Port Talbot Hospital">
 		<extension url="http://hl7.org/fhir/StructureDefinition/translation">
 			<extension url="lang">
-				<valueCode value="cym"/>
+				<valueCode value="cy"/>
 			</extension>
 			<extension url="content">
 				<valueString value="Ysbyty Castell Nedd Port Talbot"/>
 			</extension>
 		</extension>
-	</name>	
+	</name>
 	<alias value="Neath Port Talbot Hospital">
-		<extension url="https://fhir.nhs.wales/StructureDefinition/Extension-DataStandardsWales-AliasType">	
-			<valueCode value="official-name"/>	
+		<extension url="https://fhir.nhs.wales/StructureDefinition/Extension-DataStandardsWales-AliasType">
+			<valueCode value="official-name"/>
 		</extension>
 		<extension url="https://fhir.nhs.wales/StructureDefinition/Extension-DataStandardsWales-AliasType">
 			<valueCode value="preferred-name"/>
 		</extension>
-	</alias>	
+	</alias>
 	<alias value="Ysbyty Castell Nedd Port Talbot">
 		<extension url="https://fhir.nhs.wales/StructureDefinition/Extension-DataStandardsWales-AliasType">
 			<valueCode value="official-name-welsh"/>
@@ -52,7 +52,7 @@
 	<address>
 		<line value="Baglan Way"/>
 		<city value="Port Talbot"/>
-		<district value="Neath Port Talbot"/>		
+		<district value="Neath Port Talbot"/>
 		<postalCode value="SA12 7BX"/>
 		<country value="Wales"/>
 	</address>

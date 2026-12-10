@@ -1,9 +1,31 @@
 ### v2.8.0 STU2
 
+Removed Resources
+The following resources have been removed from the Wales FHIR Implementation Guide and fhir.r4.wales package.
+
+These assets were marked as deprecated in release 2.6.0 and withdrawn in release 2.7.0
+
+* .identifier slice gpClusterCode (DataStandardsWales-Organization)
+
+
+WITHDRAWN Assets: <br>
+The following assets have been marked as withdrawn in this release and have a lifecycle status of retired. These will no longer be maintained within the Wales FHIR Implementation Guide or Wales FHIR package and SHALL NOT be used for new or revised content.
+They will be removed from the next release of the Wales FHIR Implementation Guide and fhir.r4.wales 2.9.0 package
+
+* GPClusterCode naming system. Use WRTSClusterCode naming system instead.
+* DataStandardsWales-UEC-MessageEvent code system. Any valid code system agreed with the receiving system can be used instead.
+* MessageDefinition-DataStandardsWales-UEC-Arrival. Any valid message definition agreed with the receiving system can be used instead.
+* MessageDefinition-DataStandardsWales-UEC-Discharge. Any valid message definition agreed with the receiving system can be used instead.
+* MessageDefinition-DataStandardsWales-UEC-Triage. Any valid message definition agreed with the receiving system can be used instead.
+
+
 Package:
 * {{pagelink:Home/FHIR-Assets/Profile-Index.page.md,text:Profiles}}:
     * New Profiles
     * Changes to Profiles
+        * DataStandardsWales-Organization
+            * Updated version from 1.3.0 to 1.4.0
+            * .identifier slice gpClusterCode. Removed slice
         * DataStandardsWales-Specimen
             * Updated version from 0.2.1 to 0.3.0
             * .container. Added Extension-DataStandardsWales-SpecimenContainerExpiry
@@ -32,6 +54,9 @@ Package:
         * DataStandardsWales-UEC-ActivityType
             * Updated version from 1.0.1 to 1.0.2
             * Removed trailing white space from code
+        * DataStandardsWales-UEC-MessageEvent
+            * status. Updated to retired
+            * .description. Updated to indicate that the resource is WITHDRAWN
     * Removed Code Systems
 * {{pagelink:Home/FHIR-Assets/ValueSet-Index.page.md,text:ValueSets}}:
     * New Value Sets
@@ -43,10 +68,24 @@ Package:
         * Namespace for LIMS1 TCL episode number identifier
         * Namespace for LIMS2 TCLe episode number identifier
     * Changes to Naming Systems
+        * DataStandardsWales-GPCluster-Code
+            * Withdrawn Naming System. Use DataStandardsWales-WRTS-Cluster-Code instead.
     * Removed Naming Systems
 * {{pagelink:Home/FHIR-Assets/Message-Definition-Index.page.md,text:Message Definitions}}
     * New Message Definitions
     * Changes to Message Definitions
+        * MessageDefinition-DataStandardsWales-UEC-Arrival
+            * Removed HL7 extension structuredefinition-standards-status
+            * .status. Updated to retired
+            * .description. Updated to indicate that the resource is WITHDRAWN
+        * MessageDefinition-DataStandardsWales-UEC-Discharge
+            * Removed HL7 extension structuredefinition-standards-status
+            * .status. Updated to retired
+            * .description. Updated to indicate that the resource is WITHDRAWN
+        * MessageDefinition-DataStandardsWales-UEC-Triage
+            * Removed HL7 extension structuredefinition-standards-status
+            * .status. Updated to retired
+            * .description. Updated to indicate that the resource is WITHDRAWN
     * Removed Message Definitions
 * {{pagelink:Home/Example-Index.page.md,text:Examples}}:
 * Removed DataStandardWales from id, name, references and page links from all examples
@@ -64,6 +103,10 @@ Package:
         * Example-Appointment-GenSurgery
             * .start. Updated time to instant
             * .end. Updated time to instant
+        * Example-Bundle-Allergies-Degraded
+            * Patient.communication.language.system. Updated system from UKCore-HumanLanguage to urn:ietf:bcp:47
+        * Example-Bundle-MedicationList
+            * Patient.identifier:nhsNumber.extension:nhsNumberVerificationStatus. Corrected display from Number present and traced to Number present & traced
         * Example-Encounter-EmergencyAdmission
             * .status. Corrected code finished to Finished
         * Example-Location-WardE
@@ -89,6 +132,13 @@ Package:
             * id. Added Example-Observation-RespiratoryRate
         * Example-Observation-Weight
             * id. Added Example-Observation-Weight
+        * Example-Patient-AliceJones
+            * identifier:nhsNumber.extension:nhsNumberVerificationStatus. Updated display from Number present and traced to Number present & traced
+            * .communication.language.system. Updated Code System from UKCore-HumanLanguage to urn:ietf:bcp:47
+        * Example-Patient-HaroldJames
+            * .communication.language.system. Updated Code System from UKCore-HumanLanguage to urn:ietf:bcp:47
+         * Example-Patient-PeterPiper
+            * identifier:nhsNumber.extension:nhsNumberVerificationStatus. Updated display from Number present and traced to Number present & traced
         * Example-Questionnaire-GrowthChartCondition
             * .type. Corrected value
         * Example-QuestionnaireResponse-GrowthChartCondition
@@ -109,5 +159,6 @@ Guide:
 * Updated Example Index with amended example links, new examples, and additional warnings regarding use
 * Update Guide pages with amended example links
 * Updated Profile pages with amended example links
+* Updated DataStandardsWales-Organization profile page to align narrative content with profile changes
 * Updated Specimen Profile page with added Must Support element and Extension link, and removed duplicated example links
 * Updated Version Control and Ballot Process page with current status definitions
