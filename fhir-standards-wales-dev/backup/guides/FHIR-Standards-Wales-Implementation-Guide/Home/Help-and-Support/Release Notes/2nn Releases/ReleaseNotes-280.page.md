@@ -103,10 +103,6 @@ Package:
         * Example-Appointment-GenSurgery
             * .start. Updated time to instant
             * .end. Updated time to instant
-        * Example-Bundle-Allergies-Degraded
-            * Patient.communication.language.system. Updated system from UKCore-HumanLanguage to urn:ietf:bcp:47
-        * Example-Bundle-MedicationList
-            * Patient.identifier:nhsNumber.extension:nhsNumberVerificationStatus. Corrected display from Number present and traced to Number present & traced
         * Example-Encounter-EmergencyAdmission
             * .status. Corrected code finished to Finished
         * Example-Location-WardE
@@ -132,13 +128,6 @@ Package:
             * id. Added Example-Observation-RespiratoryRate
         * Example-Observation-Weight
             * id. Added Example-Observation-Weight
-        * Example-Patient-AliceJones
-            * identifier:nhsNumber.extension:nhsNumberVerificationStatus. Updated display from Number present and traced to Number present & traced
-            * .communication.language.system. Updated Code System from UKCore-HumanLanguage to urn:ietf:bcp:47
-        * Example-Patient-HaroldJames
-            * .communication.language.system. Updated Code System from UKCore-HumanLanguage to urn:ietf:bcp:47
-         * Example-Patient-PeterPiper
-            * identifier:nhsNumber.extension:nhsNumberVerificationStatus. Updated display from Number present and traced to Number present & traced
         * Example-Questionnaire-GrowthChartCondition
             * .type. Corrected value
         * Example-QuestionnaireResponse-GrowthChartCondition
