@@ -3,4 +3,4 @@ This folder contains the Simplifier Project [fhir-standards-wales](https://simpl
 
 ## Last Updated
 
-Updated at: Thu Dec 17 21:33:22 UTC 2026
+Updated at: Fri Dec 18 21:20:51 UTC 2026
